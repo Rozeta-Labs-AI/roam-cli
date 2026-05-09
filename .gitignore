@@ -1,0 +1,14 @@
+# Build artifacts
+roam-cli
+roam-pp-cli
+*.test
+*.out
+
+# Local data / config
+*.db
+*.sqlite
+.env
+.env.local
+
+# OS
+.DS_Store
